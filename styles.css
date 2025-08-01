@@ -1,0 +1,229 @@
+:root { 
+/* Definición de variables CSS para colores utilizados en el diseño */ 
+    --primary: #f08a5d; /* Color principal */ 
+    --primary-light: #f4ac8c; /* Color claro del color principal */ 
+    --primary-dark: #ec682e; /* Color oscuro del color principal */ 
+    --white: #ffffff; /* Color blanco */ 
+    --gray-light: #e6e6e6; /* Color gris claro */ 
+    --accent: #f9cdba; /* Color de acento */ 
+} 
+* { 
+    /* Estilos globales para todos los elementos */ 
+    margin: 0; /* Elimina el margen por defecto de todos los elementos */ 
+    padding: 0; /* Elimina el padding por defecto de todos los elementos */ 
+    box-sizing: border-box; /* Incluye padding y borde en el cálculo del ancho y alto de los elementos */ 
+} 
+body { 
+    /* Estilos para el cuerpo del documento */ 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente utilizada en el cuerpo */ 
+    line-height: 1.6; /* Altura de línea para mejorar la legibilidad */ 
+    color: #333; /* Color del texto */ 
+} 
+/* Header */ 
+.header { 
+    /* Estilos para el encabezado de la página */ 
+    background-color: var(--white); /* Color de fondo blanco */ 
+    padding: 1rem 2rem; /* Espaciado interno del encabezado */ 
+    position: fixed; /* Fija el encabezado en la parte superior de la página */ 
+    width: 100%; /* Ancho completo del encabezado */ 
+    top: 0; /* Posición en la parte superior */ 
+    z-index: 1000; /* Asegura que el encabezado esté por encima de otros elementos */ 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra sutil para el encabezado */ 
+    display: flex; /* Utiliza flexbox para el diseño del encabezado */ 
+    justify-content: space-between; /* Espacio entre los elementos del encabezado */ 
+    align-items: center; /* Alinea verticalmente los elementos en el centro */ 
+} 
+.logo-container { 
+    /* Contenedor para el logo */ 
+    width: 150px; /* Ancho fijo para el contenedor del logo */ 
+} 
+.logo { 
+    /* Estilos para la imagen del logo */ 
+    width: 100%; /* Ancho completo del contenedor */ 
+    height: auto; /* Mantiene la proporción de la imagen */ 
+} 
+.nav-menu { 
+    /* Estilos para el menú de navegación */ 
+    display: flex; /* Utiliza flexbox para el diseño del menú */ 
+    gap: 1rem; /* Espacio entre los botones del menú */ 
+} 
+.nav-button { 
+    /* Estilos para los botones de navegación */ 
+    background: none; /* Sin fondo */ 
+    border: none; /* Sin borde */ 
+    padding: 0.5rem 1rem; /* Espaciado interno para los botones */ 
+    color: #333; /* Color del texto de los botones */ 
+    font-size: 1rem; /* Tamaño de fuente para los botones */ 
+    cursor: pointer; /* Cambia el cursor al pasar sobre el botón */ 
+    transition: color 0.3s; /* Transición suave para el cambio de color */ 
+} 
+.nav-button:hover { 
+    /* Estilo para el botón al pasar el mouse */ 
+    color: var(--primary); /* Cambia el color al color primario */ 
+} 
+.nav-button.active { 
+    /* Estilo para el botón activo */ 
+    color: var(--primary); /* Color primario para el botón activo */ 
+    font-weight: bold; /* Texto en negrita para el botón activo */ 
+} 
+/* Sections */ 
+.section { 
+    /* Estilos para las secciones de la página */ 
+    padding: 6rem 2rem 2rem; /* Espaciado interno de las secciones */ 
+    min-height: 100vh; /* Altura mínima de la sección igual a la altura de la ventana */ 
+} 
+.section.hidden { 
+    /* Estilo para secciones ocultas */ 
+    display: none; /* No muestra la sección */ 
+} 
+/* Welcome Container */ 
+.welcome-container { 
+    /* Estilos para el contenedor de bienvenida */ 
+    text-align: center; /* Centra el texto dentro del contenedor */ 
+    padding: 4rem 0; /* Espaciado interno del contenedor */ 
+    background: linear-gradient(rgba(240, 138, 93, 0.1), rgba(240, 138, 93, 0.2)); /* Fondo con degradado */ 
+} 
+/* Features Grid */ 
+.features-grid { 
+    /* Estilos para la cuadrícula de características */ 
+    display: grid; /* Utiliza grid para el diseño */ 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));; /* Crea columnas que se ajustan automáticamente con un tamaño mínimo */ 
+    gap: 2rem; /* Espacio entre los elementos de la cuadrícula */ 
+    padding: 2rem 0; /* Espaciado interno de la cuadrícula */ 
+} 
+.feature { 
+    /* Estilos para cada característica en la cuadrícula */ 
+    padding: 2rem; /* Espaciado interno de cada característica */ 
+    background: var(--white); /* Fondo blanco para cada característica */ 
+    border-radius: 10px; /* Bordes redondeados */ 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra sutil para dar profundidad */ 
+    transition: transform 0.3s; /* Transición suave para el efecto de hover */ 
+}
+.feature:hover { 
+    /* Estilo para la característica al pasar el mouse */ 
+    transform: translateY(-5px); /* Eleva la característica ligeramente al pasar el mouse */ 
+} 
+/* Schedule */ 
+.schedule-grid { 
+    /* Estilos para la cuadrícula de horarios */ 
+    display: grid; /* Utiliza grid para el diseño */ 
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Columnas que se ajustan automáticamente */ 
+    gap: 1rem; /* Espacio entre los elementos de la cuadrícula */ 
+    padding: 2rem 0; /* Espaciado interno de la cuadrícula */ 
+} 
+.schedule-item { 
+    /* Estilos para cada elemento de horario */ 
+    text-align: center; /* Centra el texto dentro del elemento */ 
+    padding: 1rem; /* Espaciado interno del elemento */ 
+    background: var(--gray-light); /* Fondo gris claro para el elemento */ 
+    border-radius: 5px; /* Bordes redondeados */ 
+} 
+/* Plans */ 
+.plans-container { 
+    /* Estilos para el contenedor de planes */ 
+    display: grid; /* Utiliza grid para el diseño */ 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Columnas que se ajustan automáticamente */ 
+    gap: 2rem; /* Espacio entre los elementos de la cuadrícula */ 
+    padding: 2rem 0; /* Espaciado interno del contenedor */ 
+} 
+.plan-card { 
+    /* Estilos para cada tarjeta de plan */ 
+    background: var(--white); /* Fondo blanco para la tarjeta */ 
+    padding: 2rem; /* Espaciado interno de la tarjeta */ 
+    border-radius: 10px; /* Bordes redondeados */ 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra sutil para dar profundidad */ 
+    text-align: center; /* Centra el texto dentro de la tarjeta */ 
+} 
+.plan-card.featured { 
+    /* Estilo para la tarjeta de plan destacada */ 
+    background: var(--primary-light); /* Fondo claro del color primario */ 
+    transform: scale(1.05); /* Aumenta ligeramente el tamaño de la tarjeta */ 
+} 
+.price { 
+    /* Estilos para el precio en la tarjeta de plan */ 
+    font-size: 2rem; /* Tamaño de fuente grande para el precio */ 
+    color: var(--primary); /* Color del precio en color primario */ 
+    font-weight: bold; /* Texto en negrita para el precio */ 
+    margin: 1rem 0; /* Margen superior e inferior para separar el precio del resto del contenido */ 
+} 
+/* Services */ 
+.areas-grid, .classes-grid { 
+    /* Estilos para las cuadrículas de áreas y clases */ 
+    display: grid; /* Utiliza grid para el diseño */ 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Columnas que se ajustan automáticamente */ 
+    gap: 2rem; /* Espacio entre los elementos de la cuadrícula */ 
+    padding: 2rem 0; /* Espaciado interno de la cuadrícula */ 
+} 
+.area-card, .class-card { 
+    /* Estilos para cada tarjeta de área y clase */ 
+    background: var(--white); /* Fondo blanco para la tarjeta */ 
+    padding: 2rem; /* Espaciado interno de la tarjeta */ 
+    border-radius: 10px; /* Bordes redondeados */ 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra sutil para dar profundidad */ 
+} 
+/* Team */ 
+.locations-grid { 
+    /* Estilos para la cuadrícula de ubicaciones */ 
+    display: grid; /* Utiliza grid para el diseño */ 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Columnas que se ajustan automáticamente */ 
+    gap:  2rem; /* Espacio entre los elementos de la cuadrícula */ 
+    padding: 2rem 0; /* Espaciado interno de la cuadrícula */ 
+} 
+.location-card { 
+    /* Estilos para cada tarjeta de ubicación */ 
+    background: var(--white); /* Fondo blanco para la tarjeta */ 
+    padding: 2rem; /* Espaciado interno de la tarjeta */ 
+    border-radius: 10px; /* Bordes redondeados */ 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra sutil para dar profundidad */ 
+} 
+/* Contact Form */ 
+.contact-form { 
+    /* Estilos para el formulario de contacto */ 
+    max-width: 600px; /* Ancho máximo del formulario */ 
+    margin: 0 auto; /* Centra el formulario horizontalmente */ 
+    padding: 2rem; /* Espaciado interno del formulario */ 
+    background: var(--white); /* Fondo blanco para el formulario */ 
+    border-radius: 10px; /* Bordes redondeados */ 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra sutil para dar profundidad */ 
+} 
+.form-group { 
+    /* Estilos para cada grupo de formulario */ 
+    margin-bottom: 1rem; /* Margen inferior para separar los grupos */ 
+} 
+label { 
+    /* Estilos para las etiquetas de los campos del formulario */ 
+    display: block; /* Hace que la etiqueta ocupe toda la línea */ 
+    margin-bottom: 0.5rem; /* Margen inferior para separar la etiqueta del campo */ 
+} 
+input, textarea { 
+    /* Estilos para los campos de entrada y área de texto */ 
+    width: 100%; /* Ancho completo del campo */ 
+    padding: 0.5rem; /* Espaciado interno del campo */ 
+    border: 1px solid var(--gray-light); /* Borde gris claro */ 
+    border-radius: 5px; /* Bordes redondeados */ 
+} 
+.submit-button { 
+    /* Estilos para el botón de envío del formulario */ 
+    background: var(--primary); /* Fondo del botón en color primario */ 
+    color: var(--white); /* Color del texto en blanco */ 
+    padding: 0.75rem 1.5rem; /* Espaciado interno del botón */ 
+    border: none; /* Sin borde */ 
+    border-radius: 5px; /* Bordes redondeados */ 
+    cursor: pointer; /* Cambia el cursor al pasar sobre el botón */ 
+    transition: background-color 0.3s; /* Transición suave para el cambio de color de fondo */ 
+} 
+.submit-button:hover { 
+    /* Estilo para el botón de envío al pasar el mouse */ 
+    background: var(--primary-dark); /* Cambia el fondo al color oscuro del color primario */ 
+} 
+/* Footer */ 
+.footer { 
+    /* Estilos para el pie de página */ 
+    background: var(--primary-dark); /* Fondo oscuro del color primario */ 
+    color: var(--white); /* Color del texto en blanco */ 
+    text-align: center; /* Centra el texto dentro del pie de página */ 
+    padding: 1rem; /* Espaciado interno del pie de página */ 
+    position: fixed; /* Fija el pie de página en la parte inferior de la página */ 
+    bottom: 0; /* Posición en la parte inferior */ 
+    width: 100%; /* Ancho completo del pie de página */ 
+} 

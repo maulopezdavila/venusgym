@@ -1,0 +1,540 @@
+
+<!DOCTYPE html> <!-- Declaración del tipo de documento para indicar que se trata de un HTML5 -->
+<html lang="es"> <!-- Inicio del documento HTML, especificando que el idioma es español -->
+<head>
+ <meta charset="UTF-8"> <!-- Establece la codificación de caracteres a UTF-8 -->
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Configuración para responsive design -->
+ <title>Venus Gym - Tu camino hacia una mejor versión</title> <!-- Título de la página que aparecerá en la pestaña del navegador -->
+ <link rel="stylesheet" href="styles.css"> <!-- Enlace a la hoja de estilos CSS -->
+</head>
+<body>
+ <!-- Header -->
+ <header class="header"> <!-- Sección del encabezado de la página -->
+ <div class="logo-container"> <!-- Contenedor para el logo -->
+ <img src="" alt="Venus Gym Logo" class="logo"> <!-- Imagen del logo del gimnasio, sin fuente definida -->
+ </div>
+ <nav class="nav-menu"> <!-- Menú de navegación -->
+ <!-- Botones de navegación que redirigen a diferentes secciones -->
+ <button class="nav-button" data-section="inicio">Inicio</button>
+ <button class="nav-button" data-section="planes">Planes</button>
+ <button class="nav-button" data-section="servicios">Servicios</button>
+ <button class="nav-button" data-section="sobre-nosotros">Sobre Nosotros</button>
+ <button class="nav-button" data-section="contacto">Contacto</button>
+ </nav>
+ </header>
+ <!-- Sección Inicio -->
+ <section id="inicio" class="section"> <!-- Sección de bienvenida -->
+ <div class="welcome-container"> <!-- Contenedor para el mensaje de bienvenida -->
+ <h1>Bienvenidos a Venus Gym</h1> <!-- Título principal de la sección -->
+ <p>El lugar donde tus metas toman forma. Con instalaciones de clase mundial, un equipo de expertos y un enfoque integral hacia la salud y el bienestar, somos mucho más que un gimnasio. Somos tu aliado en el camino hacia una mejor versión de ti mismo.</p> <!-- Descripción de Venus Gym -->
+ </div>
+ <div class="why-choose-us"> <!-- Sección que explica por qué elegir Venus Gym -->
+ <h2>¿Por qué elegir Venus Gym?</h2> <!-- Subtítulo -->
+ <div class="features-grid"> <!-- Contenedor para las características -->
+ <div class="feature"> <!-- Característica individual -->
+ <h3>Ubicación estratégica</h3> <!-- Título de la característica -->
+ <p>Con sedes en todo Costa Rica, siempre estamos cerca de ti.</p> <!-- Descripción de la característica -->
+ </div>
+ <div class="feature"> <!-- Otra característica -->
+ <h3>Tecnología de punta</h3>
+ <p>Equipamiento moderno y áreas diseñadas para maximizar tu rendimiento.</p>
+ </div>
+ <div class="feature"> <!-- Otra característica -->
+ <h3>Variedad de clases</h3>
+ <p>Desde yoga y pilates hasta CrossFit y entrenamiento funcional.</p>
+ </div>
+ <div class="feature"> <!-- Otra característica -->
+ <h3>Comunidad</h3>
+ <p>Formamos una red de apoyo donde todos comparten el deseo de superarse.</p>
+ </div>
+ </div>
+ </div>
+ <div class="schedule"> <!-- Sección del horario de atención -->
+ <h2>Horario de Atención</h2> <!-- Título de la sección -->
+ <div class="schedule-grid"> <!-- Contenedor para el horario -->
+ <div class="schedule-item"> <!-- Horario para lunes a viernes -->
+ <h3>Lunes a viernes</h3>
+ <p>5:00 a.m. - 10:00 p.m.</p>
+ </div>
+ <div class="schedule-item"> <!-- Horario para sábados -->
+ <h3>Sábados</h3>
+ <p>6:00 a.m. - 8:00 p.m.</p>
+ </div>
+ <div class="schedule-item"> <!-- Horario para domingos y feriados -->
+ <h3>Domingos y feriados</h3>
+ <p>7:00 a.m. - 4:00 p.m.</p>
+ </div>
+ </div>
+ <p class="schedule-note">Venus Gym también cuenta con sedes 24/7 en Alajuela y Heredia para aquellos que prefieren entrenar en horarios no convencionales.</p> <!-- Nota sobre las sedes 24/7 -->
+ </div>
+ </section>
+ <!-- Sección Planes -->
+ <section id="planes" class="section hidden"> <!-- Sección que muestra los diferentes planes de membresía -->
+ <div class="plans-intro"> <!-- Introducción a los planes -->
+ <h2>Nuestros Planes</h2> <!-- Título de la sección -->
+ <p>En Venus Gym, entendemos que cada persona tiene diferentes necesidades y objetivos. Por eso, hemos diseñado planes flexibles que se adaptan a tu estilo de vida.</p> <!-- Descripción de los planes -->
+ </div>
+ <div class="plans-container"> <!-- Contenedor para los planes -->
+ <div class="plan-card"> <!-- Tarjeta del plan básico -->
+ <h3>Plan Básico</h3> <!-- Título del plan -->
+ <div class="price">₡20,000</div> <!-- Precio del plan -->
+ <ul> <!-- Lista de beneficios del plan -->
+ <li>Acceso a una sede de tu elección</li>
+ <li>Participación en clases grupales generales</li>
+ <li>Descuento del 10% en nuestra tienda de suplementos</li>
+ </ul>
+ </div>
+ <div class="plan-card featured"> <!-- Tarjeta del plan premium, destacada -->
+ <h3>Plan Premium</h3>
+ <div class="price">₡40,000</div>
+ <ul>
+ <li>Acceso a todas las sedes</li>
+ <li>Clases grupales exclusivas</li>
+ <li>1 sesión de asesoría con un entrenador personal al mes</li>
+ </ul>
+ </div>
+ <div class="plan-card"> <!-- Tarjeta del plan VIP -->
+ <h3>Plan VIP</h3>
+ <div class="price">₡65,000</div>
+ <ul>
+ <li>Todos los beneficios Premium</li>
+ <li>Entrenador personal dedicado (2 sesiones por semana)</li>
+ <li>Acceso ilimitado al área de wellness</li>
+ <li>Evaluaciones trimestrales de composición corporal</li>
+ </ul>
+ </div>
+ </div>
+ <div class="promotions"> <!-- Sección de promociones y descuentos -->
+ <h3>Promociones y descuentos</h3> <!-- Título de la sección -->
+ <ul> <!-- Lista de promociones -->
+ <li>Inscripción gratis para nuevos miembros este mes</li>
+ <li>Descuento del 15% para estudiantes y personas mayores de 60 años</li>
+ <li>Planes corporativos personalizados para empresas</li>
+ </ul>
+ </div>
+ </section>
+ <!-- Sección Servicios -->
+ <section id="servicios" class="section hidden"> <!-- Sección que detalla los servicios ofrecidos -->
+ <div class="services-intro"> <!-- Introducción a los servicios -->
+ <h2>Nuestros Servicios</h2> <!-- Título de la sección -->
+ <p>En Venus Gym, ofrecemos mucho más que un lugar para entrenar. Queremos ser tu centro de bienestar y desarrollo personal.</p> <!-- Descripción de los servicios -->
+ <br>
+ <br>
+ </div>
+ <div class="gym-areas"> <!-- Sección que describe las áreas del gimnasio -->
+ <h3>Áreas del gimnasio</h3> <!-- Título de la sección -->
+ <div class="areas-grid"> <!-- Contenedor para las áreas -->
+ <div class="area-card"> <!-- Tarjeta para la zona de cardio -->
+ <h4>Zona de cardio</h4> <!-- Título de la zona -->
+ <p>Equipos de última generación como caminadoras, elípticas, bicicletas estáticas y máquinas de remo.</p> <!-- Descripción de la zona -->
+ </div>
+ <div class="area-card"> <!-- Tarjeta para la zona de pesas libres -->
+ <h4>Zona de pesas libres</h4>
+ <p>Mancuernas hasta 50 kg, barras olímpicas, kettlebells, y discos recubiertos de goma.</p>
+ </div>
+ <div class="area-card"> <!-- Tarjeta para máquinas de fuerza -->
+ <h4>Máquinas de fuerza</h4>
+ <ul> <!-- Lista de máquinas disponibles -->
+ <li>Prensa de piernas</li>
+ <li>Multipower</li>
+ <li>Máquinas de pectorales, espalda, bíceps, tríceps, y hombros </li>
+ <li>Poleas ajustables</li>
+ </ul>
+ </div>
+ <div class="area-card"> <!-- Tarjeta para entrenamiento funcional -->
+ <h4>Entrenamiento funcional</h4>
+ <ul> <!-- Lista de equipos para entrenamiento funcional -->
+ <li>Cuerdas de batalla</li>
+ <li>TRX</li>
+ <li>Pelotas medicinales</li>
+ <li>Jaulas de CrossFit</li>
+ </ul>
+ </div>
+ <div class="area-card"> <!-- Tarjeta para el área de estiramiento -->
+ <h4>Área de estiramiento</h4>
+ <ul> <!-- Lista de equipos para estiramiento -->
+ <li>Colchonetas</li>
+ <li>Foam rollers</li>
+ <li>Barras de estiramiento</li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ <div class="group-classes"> <!-- Sección de clases grupales -->
+ <h3>Clases grupales</h3> <!-- Título de la sección -->
+ <div class="classes-grid"> <!-- Contenedor para las clases -->
+ <div class="class-card"> <!-- Tarjeta para la clase de Zumba -->
+ <h4>Zumba</h4> <!-- Título de la clase -->
+ </div>
+ <div class="class-card"> <!-- Tarjeta para la clase de Spinning -->
+ <h4>Spinning</h4>
+ </div>
+ <div class="class-card"> <!-- Tarjeta para la clase de HIIT -->
+ <h4>Entrenamiento HIIT</h4>
+ </div>
+ <div class="class-card"> <!-- Tarjeta para la clase de Yoga -->
+ <h4>Yoga (Hatha, Vinyasa, y Power)</h4>
+ </div>
+ <div class="class-card"> <!-- Tarjeta para la clase de defensa personal -->
+ <h4>Clases de defensa personal</h4>
+ </div>
+ </div>
+ </div>
+ <div class="wellness"> <!-- Sección de wellness y otros servicios -->
+ <h3>Wellness y más</h3> <!-- Título de la sección -->
+ <ul> <!-- Lista de servicios de wellness -->
+ <li>Nutricionistas disponibles para planes personalizados</li>
+ <li>Sesiones de fisioterapia y masajes deportivos</li>
+ <li>Evaluación física inicial gratuita para todos los nuevos miembros</li>
+ </ul>
+ <br>
+ <br>
+ <br>
+ <br>
+ </div>
+ </section>
+ <!-- Sección Sobre Nosotros -->
+ <section id="sobre-nosotros" class="section hidden"> <!-- Sección que habla sobre la filosofía del gimnasio -->
+ <div class="about-intro"> <!-- Introducción sobre el gimnasio -->
+ <h2>Sobre Nosotros</h2> <!-- Título de la sección -->
+ <p>En Venus Gym, creemos que el fitness es un estilo de vida y no solo una actividad. Desde 2015, hemos trabajado para crear un espacio donde cada persona pueda encontrar la motivación, el apoyo, y las herramientas para transformar su vida.</p> <!-- Descripción de la filosofía del gimnasio -->
+ <br>
+ <br>
+ </div>
+ <div class="mission"> <!-- Sección que describe la misión del gimnasio -->
+ <h3>Nuestra misión</h3> <!-- Título de la sección -->
+ <p>Promover un estilo de vida saludable al combinar tecnología, entrenamiento profesional y una comunidad positiva.</p> <!-- Descripción de la misión -->
+ <br>
+ <br>
+ </div>
+ <div class="team"> <!-- Sección que presenta al equipo del gimnasio -->
+ <h3>Nuestro equipo</h3> <!-- Título de la sección -->
+ <div class="locations-grid"> <!-- Contenedor para las ubicaciones del equipo -->
+ <div class="location-card"> <!-- Tarjeta para la sede de San José - Escazú -->
+ <h4>San José - Escazú</h4> <!-- Título de la ubicación -->
+ <div class="team-member manager"> <!-- Miembro del equipo: Gerente -->
+ <h5>Andrea Morales</h5> <!-- Nombre del gerente -->
+ <p>Gerente de Sede</p> <!-- Cargo del gerente -->
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Entrenador -->
+ <h5>Luis Jiménez</h5>
+ <p>Entrenador</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Instructora de spinning y Zumba -->
+ <h5>Carolina Pacheco</h5>
+ <p>Instructora de spinning y Zumba</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Coach de fuerza y rehabilitación deportiva -->
+ <h5>Esteban Vargas</h5>
+ <p>Coach de fuerza y rehabilitación deportiva.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Nutricionista deportiva -->
+ <h5>Valeria Quesada</h5>
+ <p>Nutricionista deportiva.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Fisioterapeuta -->
+ <h5>Pablo Gutiérreza</h5>
+ <p>Fisioterapeuta.</p>
+ <br>
+ </div>
+ </div>
+ <div class="location-card"> <!-- Tarjeta para la sede de Heredia - Belén -->
+ <h4>Heredia - Belén</h4>
+ <div class="team-member manager"> <!-- Miembro del equipo: Gerente -->
+ <h5>Gabriel Soto</h5>
+ <p>Gerente de Sede</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Instructora de yoga -->
+ <h5>María Fernanda Rojas</h5>
+ <p>Instructora de yoga certificada en Vinyasa y yoga terapéutico.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Especialista en entrenamiento con pesas -->
+ <h5>Fernando López</h5>
+ <p>Especialista en entrenamiento con pesas y técnicas avanzadas de fuerza.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Instructora de defensa personal -->
+ <h5>Natalia Solís</h5>
+ <p>Instructora de defensa personal con certificación en Krav Maga.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Nutricionista deportiva -->
+ <h5>Andrea Calderón</h5>
+ <p>Nutricionista deportiva.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Masajista deportivo -->
+ <h5>Ricardo Gómez</h5>
+ <p>Masajista deportivo.</p>
+ <br>
+ </div>
+ </div>
+ <div class="location-card"> <!-- Tarjeta para la sede de Cartago - Centro -->
+ <h4>Cartago - Centro</h4>
+ <div class="team-member manager"> <!-- Miembro del equipo: Gerente -->
+ <h5>Daniela Espinoza</h5>
+ <p>Gerente de Sede</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Coach de CrossFit -->
+ <h5>Javier Campos</h5>
+ <p>Coach de CrossFit y levantamiento olímpico.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Especialista en pilates -->
+ <h5>Rebeca Hernández</h5>
+ <p>Especialista en pilates y entrenamiento postural.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Coach de fuerza -->
+ <h5>Esteban Vargas</h5>
+ <p>Coach de fuerza y rehabilitación deportiva.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Fisioterapeuta -->
+ <h5>Paula Jiménez</h5>
+ <p>Fisioterapeuta</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Nutricionista -->
+ <h5>Luis Alvarado</h5>
+ <p>Nutricionista especializado en dietas para ganancia muscular.</p>
+ <br>
+ </div>
+ </div>
+ <div class="location-card"> <!-- Tarjeta para la sede de Alajuela - City Mall -->
+ <h4>Alajuela - City Mall</h4> <!-- Título de la ubicación -->
+ <div class="team-member manager"> <!-- Miembro del equipo: Gerente -->
+ <h5>Natalie Méndez</h5>
+ <p>Gerente de Sede</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Instructor de spinning -->
+ <h5>José Pérez</h5>
+ <p>Instructor de spinning y entrenamiento cardiovascular.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Coach de calistenia -->
+ <h5>Sofía Ramírez</h5>
+ <p>Coach de calistenia y acondicionamiento físico.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Especialista en técnicas de peso libre -->
+ <h5>Héctor Salazar</h5>
+ <p>Especialista en programas para principiantes y técnicas de peso libre.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Nutricionista deportiva -->
+ <h5>Cristina Morales</h5>
+ <p>Nutricionista deportiva con enfoque en rendimiento físico.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Fisioterapeuta experto -->
+ <h5>Mauricio Quesada</h5>
+ <p>Fisioterapeuta experto en recuperación postquirúrgica.</p>
+ <br>
+ </div>
+ </div>
+ <div class="location-card"> <!-- Tarjeta para la sede de Puntarenas - Paseo de los Turistas -->
+ <h4>Puntarenas - Paseo de los Turistas</h4> <!-- Título de la ubicación -->
+ <div class="team-member manager"> <!-- Miembro del equipo: Gerente -->
+ <h5>Adriana Céspedes</h5>
+ <p>Gerente de Sede</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Coach de entrenamiento funcional -->
+ <h5>Jonathan León</h5>
+ <p>Coach de entrenamiento funcional en la playa.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Especialista en Zumba -->
+ <h5>Mónica Castro</h5>
+ <p>Especialista en Zumba y baile fitness.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Entrenador personal -->
+ <h5>Javier Espinoza</h5>
+ <p>Entrenador personal enfocado en resistencia cardiovascular.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Masajista especializada -->
+ <h5>Laura Vargas</h5>
+ <p>Masajista especializada en técnicas relajantes y deportivas.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Nutricionista -->
+ <h5>Daniel Rivera</h5>
+ <p>Nutricionista con experiencia en dietas para deportistas acuáticos.</p>
+ <br>
+ </div>
+ </div>
+ <div class="location-card"> <!-- Tarjeta para la sede de Guanacaste - Tamarindo -->
+ <h4>Guanacaste - Tamarindo</h4> <!-- Título de la ubicación -->
+ <div class="team-member manager"> <!-- Miembro del equipo: Gerente -->
+ <h5>Raúl Sánchez</h5>
+ <p>Gerente de Sede</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Coach de yoga -->
+ <h5>Karen Gómez</h5>
+ <p>Coach de yoga y meditación con enfoque en conexión mente-cuerpo.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Especialista en entrenamiento funcional -->
+ <h5>Alberto Rojas</h5>
+ <p>Especialista en entrenamiento funcional y boot camps.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Instructora de pilates -->
+ <h5>Gabriela Chaves</h5>
+ <p>Instructora de pilates y fuerza.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Fisioterapeuta especializada -->
+ <h5>Verónica Torres</h5>
+ <p>Fisioterapeuta especializada en surfistas y deportistas extremos.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Nutricionista -->
+ <h5>Luis Martínez</h5>
+ <p>Nutricionista enfocado en alimentación para actividades acuáticas.</p>
+ <br>
+ </div>
+ </div>
+ <div class="location-card"> <!-- Tarjeta para la sede de Limón - Puerto Viejo -->
+ <h4>Limón - Puerto Viejo</h4> <!-- Título de la ubicación -->
+ <div class="team-member manager"> <!-- Miembro del equipo: Gerente -->
+ <h5>Sofía Herrera</h5>
+ <p>Gerente de Sede</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Instructor de baile fitness -->
+ <h5>Carlos Méndez</h5>
+ <p>Instructor de baile fitness y Zumba tropical.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Especialista en pilates -->
+ <h5>Estefanía Calderón</h5>
+ <p>Especialista en pilates y yoga para principiantes.</p>
+ <br>
+ </div>
+ <div class="team-member entrenador"> <!-- Miembro del equipo: Entrenador de fuerza -->
+ <h5>Juan Araya</h5>
+ <p>Entrenador de fuerza con enfoque en técnicas de peso libre.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Nutricionista -->
+ <h5>Mariela Jiménez</h5>
+ <p>Nutricionista con experiencia en dietas vegetarianas y veganas.</p>
+ <br>
+ </div>
+ <div class="team-member staffadicional"> <!-- Miembro del equipo: Masajista -->
+ <h5>Daniel Mora</h5>
+ <p>Masajista con especialidad en técnicas de relajación profunda.</p>
+ <br>
+ </div>
+ </div>
+ </div>
+ </div>
+ </section>
+ <!-- Sección Contacto -->
+ <section id="contacto" class="section hidden"> <!-- Sección de contacto para los usuarios -->
+ <div class="contact-intro"> <!-- Introducción a la sección de contacto -->
+ <h2>¡Estamos aquí para ti!</h2> <!-- Título de la sección -->
+ <p>Queremos resolver tus dudas, escuchar tus comentarios y ayudarte a dar el primer paso.</p> <!-- Mensaje de bienvenida -->
+ <br>
+ <br>
+ </div>
+ <div class="contact-info"> <!-- Información de contacto -->
+ <div class="contact-item"> <!-- Información de teléfono -->
+ <h3>Teléfono</h3>
+ <p>800-VENUS (800-83687)</p> <!-- Número de contacto -->
+ <br>
+ <br>
+ </div>
+ <div class="contact-item"> <!-- Información de correo electrónico -->
+ <h3>Correo</h3>
+ <p>info@venusgym.co.cr</p> <!-- Dirección de correo -->
+ <br>
+ <br>
+ </div>
+ <div class="contact-item"> <!-- Información de redes sociales -->
+ <h3>Redes sociales</h3>
+ <div class="social-links"> <!-- Enlaces a redes sociales -->
+ <a href="#" class="social-link">Facebook</a>
+ <a href="#" class="social-link">Instagram</a>
+ <a href="#" class="social-link">YouTube</a>
+ </div>
+ </div>
+ </div>
+ <div class="locations"> <!-- Sección para encontrar sedes -->
+ <br>
+ <h3>Encuentra tu sede más cercana</h3> <!-- Título de la sección -->
+ <div class="locations-grid"> <!-- Contenedor para las ubicaciones -->
+ <div class="location-item"> <!-- Ubicación de San José -->
+ <h4>San José</h4 <p>Av. Escazú, detrás de Multiplaza</p> <!-- Dirección de la sede en San José -->
+ </div>
+ <div class="location-item"> <!-- Ubicación de Heredia -->
+ <h4>Heredia:</h4>
+ <p>Centro Comercial Oxígeno.</p> <!-- Dirección de la sede en Heredia -->
+ </div>
+ <div class="location-item"> <!-- Ubicación de Alajuela -->
+ <h4>Alajuela:</h4>
+ <p>City Mall, 3er piso.</p> <!-- Dirección de la sede en Alajuela -->
+ </div>
+ <div class="location-item"> <!-- Ubicación de Cartago -->
+ <h4>Cartago: </h4>
+ <p>Frente al Tecnológico de Costa Rica.</p> <!-- Dirección de la sede en Cartago -->
+ </div>
+ <div class="location-item"> <!-- Ubicación de Guanacaste -->
+ <h4>Guanacaste:</h4>
+ <p>Tamarindo Beachfront Plaza.</p> <!-- Dirección de la sede en Guanacaste -->
+ </div>
+ <div class="location-item"> <!-- Ubicación de Puntarenas -->
+ <h4>Puntarenas: </h4>
+ <p>Paseo de los Turistas.</p> <!-- Dirección de la sede en Puntarenas -->
+ </div>
+ <div class="location-item"> <!-- Ubicación de Limón -->
+ <h4>Limón:</h4>
+ <p>Centro de Puerto Viejo.</p> <!-- Dirección de la sede en Limón -->
+ </div>
+ </div>
+ </div>
+ <div class="contact-form"> <!-- Formulario de contacto -->
+ <h3>Formulario de contacto</h3> <!-- Título del formulario -->
+ <p>Llena el siguiente formulario y nos pondremos en contacto contigo en menos de 24 horas.</p> <!-- Instrucciones para el formulario -->
+ <form id="contactForm"> <!-- Inicio del formulario -->
+ <div class="form-group"> <!-- Grupo de campos para el nombre -->
+ <label for="name">Nombre completo</label> <!-- Etiqueta para el campo de nombre -->
+ <input type="text" id="name" name="name" required> <!-- Campo de entrada para el nombre -->
+ </div>
+ <div class="form-group"> <!-- Grupo de campos para el correo electrónico -->
+ <label for="email">Correo electrónico</label> <!-- Etiqueta para el campo de correo -->
+ <input type="email" id="email" name="email" required> <!-- Campo de entrada para el correo -->
+ </div>
+ <div class="form-group"> <!-- Grupo de campos para el teléfono -->
+ <label for="phone">Teléfono</label> <!-- Etiqueta para el campo de teléfono -->
+ <input type="tel" id="phone" name="phone"> <!-- Campo de entrada para el teléfono -->
+ </div>
+ <div class="form-group"> <!-- Grupo de campos para el mensaje -->
+ <label for="message">Mensaje</label> <!-- Etiqueta para el campo de mensaje -->
+ <textarea id="message" name="message" required></textarea> <!-- Área de texto para el mensaje -->
+ </div>
+ <button type="submit" class="submit-button">Enviar mensaje</button> <!-- Botón para enviar el formulario -->
+ </form>
+ </div>
+ </section>
+ <!-- Footer -->
+ <footer class="footer"> <!-- Sección del pie de página -->
+ <p>Venus Gym - Tu camino hacia una mejor versión</p> <!-- Mensaje en el pie de página -->
+ </footer>
+ <script src="script.js"></script> <!-- Enlace al archivo JavaScript -->
+</body>
+</html>
